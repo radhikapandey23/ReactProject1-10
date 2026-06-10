@@ -1,0 +1,27 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #121212;
+}
+
+.clock-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.clock-container h1 {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+.clock-container h2 {
+  font-size: 4rem;
+  padding: 20px 40px;
+  border-radius: 15px;
+  background: #1e1e1e;
+  box-shadow: 0 0 20px rgba(255, 255, 255, 0.2);
+}

@@ -1,0 +1,46 @@
+body {
+  background-color: black;
+}
+
+.container {
+  background-color: white;
+  padding: 43px;
+  /* display: flex; */
+  width: 361px;
+  text-align: center;
+  border-radius: 10px;
+  margin-top: 122px;
+}
+
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btn {
+  font-size: 23px;
+  padding: 8px 23px;
+  margin: 13px;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 3px;
+}
+
+.inc {
+  background-color: green;
+}
+
+.reset {
+  background-color: blue;
+}
+
+.dec {
+  background-color: red;
+}
+
+.reset:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
